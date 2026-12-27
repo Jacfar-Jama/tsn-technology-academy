@@ -4,6 +4,8 @@
 const tsnCourses = [
   {
     id: "ccna",
+    image: "assets/images/networking.jpg",
+    imageAlt: "Ethernet cables connected to network switch ports",
     title: "Cisco CCNA",
     category: "Networking",
     provider: "Cisco",
@@ -14,6 +16,8 @@ const tsnCourses = [
   },
   {
     id: "network-plus",
+    image: "assets/images/it-infrastructure.jpg",
+    imageAlt: "IT professional configuring cables in a server rack",
     title: "CompTIA Network+",
     category: "Networking",
     provider: "CompTIA",
@@ -24,6 +28,8 @@ const tsnCourses = [
   },
   {
     id: "security-plus",
+    image: "assets/images/cybersecurity.jpg",
+    imageAlt: "Computer screen displaying a cybersecurity monitoring interface",
     title: "CompTIA Security+",
     category: "Cybersecurity",
     provider: "CompTIA",
@@ -34,6 +40,8 @@ const tsnCourses = [
   },
   {
     id: "aws-cloud",
+    image: "assets/images/cloud-servers.jpg",
+    imageAlt: "Server racks and network cabling inside a data centre",
     title: "AWS Cloud Practitioner",
     category: "Cloud Computing",
     provider: "AWS",
@@ -44,6 +52,8 @@ const tsnCourses = [
   },
   {
     id: "azure-fundamentals",
+    image: "assets/images/cloud-servers.jpg",
+    imageAlt: "Server racks and network cabling inside a data centre",
     title: "Microsoft Azure Fundamentals",
     category: "Cloud Computing",
     provider: "Microsoft",
@@ -54,6 +64,8 @@ const tsnCourses = [
   },
   {
     id: "fortinet-security",
+    image: "assets/images/networking.jpg",
+    imageAlt: "Ethernet cables connected to network switch ports",
     title: "Fortinet Network Security",
     category: "Cybersecurity",
     provider: "Fortinet",
@@ -64,6 +76,8 @@ const tsnCourses = [
   },
   {
     id: "vmware",
+    image: "assets/images/cloud-servers.jpg",
+    imageAlt: "Server racks and network cabling inside a data centre",
     title: "VMware Virtualization",
     category: "IT Infrastructure",
     provider: "VMware by Broadcom",
@@ -74,6 +88,8 @@ const tsnCourses = [
   },
   {
     id: "ai-fundamentals",
+    image: "assets/images/ai-computing.jpg",
+    imageAlt: "Close-up of a processor and electronic components on a circuit board",
     title: "Artificial Intelligence Fundamentals",
     category: "Artificial Intelligence",
     provider: "TSN Technology Academy",
@@ -84,6 +100,8 @@ const tsnCourses = [
   },
   {
     id: "software-engineering",
+    image: "assets/images/software-development.jpg",
+    imageAlt: "Laptop displaying programming code",
     title: "Software Engineering",
     category: "Software Development",
     provider: "TSN Technology Academy",
@@ -94,6 +112,8 @@ const tsnCourses = [
   },
   {
     id: "electronics-smart",
+    image: "assets/images/electronics.jpg",
+    imageAlt: "Raspberry Pi board with USB ports and electronic components",
     title: "Electronics and Smart Systems",
     category: "Electronics",
     provider: "TSN Technology Academy",

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Celebrate student achievements at TSN Technology Academy. Browse photographs from our certificate presentations and course completion celebrations.">
+<meta name="theme-color" content="#102544">
+<title>Certificate Gallery | TSN Technology Academy</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/certificates-data.js" defer></script>
+<script src="assets/js/certificates.js" defer></script>
+</head>
+<body>
+
+<header><div class="container nav">
+  <a href="index.html" class="brand">
+    <img src="assets/images/tsn-logo-orange.png" alt="TSN Technology Academy logo">
+    <div class="brand-name">TSN TECHNOLOGY ACADEMY<span>LEARN. BUILD. INNOVATE.</span></div>
+  </a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="programs.html">Programs</a><a href="courses.html">Courses</a><a href="certificates.html">Gallery</a><a href="contact.html">Contact</a><a href="contact.html" class="btn">Get in touch</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero page-hero"><div class="container"><div class="hero-content">
+<div class="eyebrow">CERTIFICATE GALLERY</div><h1>Celebrating every achievement.</h1>
+<p>A moment of recognition for the learning, dedication and hard work behind every certificate. Explore moments from our student certificate presentations.</p>
+<a href="#certificate-gallery" class="btn">View the gallery ↓</a>
+</div></div></section>
+<section id="certificate-gallery"><div class="container">
+<div class="section-heading"><div class="kicker">OUR STUDENTS, THEIR MILESTONES</div><h2>Proud moments. New beginnings.</h2><p>Photos from certificate handovers and course completion celebrations at TSN Technology Academy. Select a photo to see it in full.</p></div>
+<div class="grid certificate-grid" id="certificate-photos"></div>
+<div class="gallery-empty" id="certificate-empty"><span class="gallery-label">THE NEXT CHAPTER</span><h3>Celebration photos are on their way.</h3><p>We look forward to sharing moments from our students’ certificate presentations here.</p><a href="courses.html" class="btn btn-outline">Explore our courses →</a></div>
+<noscript><p class="gallery-noscript">Enable JavaScript to browse certificate photos.</p></noscript>
+</div></section>
+<dialog class="photo-dialog" id="certificate-viewer" aria-labelledby="certificate-photo-title">
+<div class="photo-dialog-toolbar"><h2 id="certificate-photo-title"></h2><button class="photo-close" type="button" aria-label="Close photo" autofocus>×</button></div>
+<img id="certificate-full-photo" alt=""><p id="certificate-photo-caption"></p>
+</dialog>
+<section class="cta"><div class="container"><div class="kicker">YOUR JOURNEY STARTS HERE</div><h2>Make your next milestone count.</h2><p>Build practical technology skills with TSN and take the next step in your learning journey.</p><a href="courses.html" class="btn">Find your course →</a></div></section>
+</main>
+
+<footer><div class="container">
+  <div class="footer-grid">
+    <div class="footer-brand"><img src="assets/images/tsn-logo-orange.png" alt="TSN logo"><h3>TSN TECHNOLOGY ACADEMY.</h3><p>Practical technology education, professional development and career-focused training in Hargeisa.</p></div>
+    <div><h3>Explore</h3><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="courses.html">Courses</a><a href="certificates.html">Gallery</a><a href="contact.html">Contact</a></div>
+    <div><h3>Connect</h3><a href="mailto:info@tsntechnologyacademy.com">Email us</a><a href="https://wa.me/252637979800" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.facebook.com/p/Tsn-technology-100092598261936/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.tiktok.com/@tsntechnologyacademy" target="_blank" rel="noopener noreferrer">TikTok</a></div>
+  </div><div class="copyright">© <span id="year"></span> TSN Technology Academy. All rights reserved.</div>
+</div></footer>
+
+</body>
+</html>

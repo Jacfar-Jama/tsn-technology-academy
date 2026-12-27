@@ -16,9 +16,14 @@ document.addEventListener("DOMContentLoaded", function () {
     selected.forEach(function (course) {
       const article = document.createElement("article");
       article.className = "course-card";
-      const image = document.createElement("div");
+      const image = document.createElement("img");
       image.className = "course-image";
-      image.textContent = "⌘";
+      image.src = course.image;
+      image.alt = course.imageAlt;
+      image.width = 960;
+      image.height = 540;
+      image.loading = "lazy";
+      image.decoding = "async";
       const info = document.createElement("div");
       info.className = "course-info";
       const tag = document.createElement("span");

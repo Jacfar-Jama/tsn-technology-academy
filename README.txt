@@ -7,7 +7,7 @@ The three supplied logo colour versions have been added:
   assets/images/tsn-logo-purple.png
   assets/images/tsn-logo-green.png
 
-The orange logo is currently used in the header and footer on all four pages.
+The orange logo is currently used in the header and footer on all five pages.
 To change the website to purple or green, open each HTML file and replace
 "tsn-logo-orange.png" with "tsn-logo-purple.png" or "tsn-logo-green.png".
 
@@ -17,6 +17,7 @@ PROJECT STRUCTURE
   ├── programs.html              Training areas
   ├── courses.html               Course listing and filters
   ├── contact.html               Contact details and links
+  ├── certificates.html          Certificate presentation gallery
   ├── README.txt                 These instructions
   └── assets/
       ├── css/
@@ -38,7 +39,7 @@ HOW TO TEST ON YOUR WINDOWS PC
 4. Choose a folder you can find easily (for example, Desktop), then click Extract.
 5. Open the extracted "tsn-technology-academy" folder.
 6. Double-click index.html. It should open in Microsoft Edge or Google Chrome.
-7. Use the navigation links to test Home, Programs, Courses and Contact.
+7. Use the navigation links to test Home, Programs, Courses, Gallery and Contact.
 8. Keep the whole folder together. Do not move index.html away from the assets folder.
 
 OPTIONAL: TEST WITH VISUAL STUDIO CODE
@@ -52,7 +53,7 @@ This is optional; double-clicking index.html is enough for this static site.
 
 HOW TO CHANGE THE LOGO COLOUR
 The website currently uses the orange logo. In index.html, programs.html,
-courses.html and contact.html, find:
+courses.html, certificates.html and contact.html, find:
   assets/images/tsn-logo-orange.png
 Replace it with one of:
   assets/images/tsn-logo-purple.png
@@ -64,7 +65,7 @@ HOW TO EDIT COURSES
 2. Find the tsnCourses list.
 3. Copy an existing course object, including its opening and closing braces.
 4. Paste it before the final closing ];.
-5. Change its id, title, category, provider, description and level.
+5. Change its id, title, category, provider, description, level, image and imageAlt.
 6. Keep every course id unique.
 7. Set published: true to show it, or published: false to hide it.
 8. Save and refresh the website.
@@ -76,12 +77,16 @@ WEBSITE FILES AND CODE
 - programs.html: programs page structure and content.
 - courses.html: courses page structure and content.
 - contact.html: contact page structure and content.
+- certificates.html: certificate presentation gallery.
+- assets/js/certificates-data.js: editable gallery photo list.
+- assets/js/certificates.js: gallery rendering and full-size photo viewer.
 - assets/css/style.css: colours, fonts, spacing, mobile layout and appearance.
 - assets/js/main.js: shared navigation and footer behaviour.
 - assets/js/home.js: homepage course rendering.
 - assets/js/courses.js: course page rendering and filtering.
 - assets/js/courses-data.js: editable course data.
-- assets/images/: all three supplied TSN logo colour versions.
+- assets/images/: supplied TSN logos and locally stored Pexels photos.
+- assets/images/SOURCES.md: photo sources and replacement instructions.
 
 CONTACT DETAILS INCLUDED
 TSN Technology Academy
@@ -99,3 +104,31 @@ student registration system or server-side contact form. WhatsApp and email
 links open the relevant external application. Before publishing publicly,
 check all course details, permissions and contact information, and host the
 site using HTTPS.
+
+CERTIFICATE GALLERY
+The Gallery link opens certificates.html, which displays certificate handover
+photos. The gallery starts empty until you add your presentation photographs.
+
+1. Save photos in assets/images/certificates/ (create this folder if needed).
+   Use web-friendly JPEG files, ideally around 1600 pixels wide.
+2. Open assets/js/certificates-data.js.
+3. Add an object inside the tsnCertificates array for each photo, for example:
+
+   const tsnCertificates = [
+     {
+       image: "assets/images/certificates/ccna-presentation.jpg",
+       alt: "A student receiving a certificate from their trainer",
+       title: "CCNA certificate presentation",
+       course: "Cisco CCNA",
+       date: "2026-12-27"
+     }
+   ];
+
+Replace the example with the photo's actual filename and details. Course and
+date are optional; use YYYY-MM-DD for dates. Separate entries with commas.
+Entries appear in the order listed; put the newest photos first.
+4. Save, deploy the changed files with the photos, and refresh the Gallery.
+
+Select a photo to open it in full. Close it with the close button, Escape,
+or by clicking outside the viewer. This static site has no admin upload form;
+photos are published by updating these files.
