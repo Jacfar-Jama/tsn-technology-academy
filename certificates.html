@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Celebrate student achievements at TSN Technology Academy. Browse photographs from our certificate presentations and course completion celebrations.">
+<meta name="description" content="Explore student projects, practical training, graduations and certificate presentations at TSN Technology Academy.">
 <meta name="theme-color" content="#102544">
-<title>Certificate Gallery | TSN Technology Academy</title>
-<link rel="stylesheet" href="assets/css/style.css">
+<title>Student Gallery | TSN Technology Academy</title>
+<link rel="stylesheet" href="assets/css/style.css?v=certificate-albums">
 <script src="assets/js/main.js" defer></script>
-<script src="assets/js/certificates-data.js" defer></script>
-<script src="assets/js/certificates.js" defer></script>
+<script src="assets/js/certificates-data.js?v=rack-building-2026" defer></script>
+<script src="assets/js/certificates.js?v=albums" defer></script>
 </head>
 <body>
 
@@ -26,19 +26,25 @@
 
 <main>
 <section class="hero page-hero"><div class="container"><div class="hero-content">
-<div class="eyebrow">CERTIFICATE GALLERY</div><h1>Celebrating every achievement.</h1>
-<p>A moment of recognition for the learning, dedication and hard work behind every certificate. Explore moments from our student certificate presentations.</p>
+<div class="eyebrow">STUDENT GALLERY</div><h1>Celebrating every achievement.</h1>
+<p>Explore the learning, teamwork and achievements of our students, from hands-on networking and cybersecurity projects to graduations and certificate presentations.</p>
 <a href="#certificate-gallery" class="btn">View the gallery ↓</a>
 </div></div></section>
 <section id="certificate-gallery"><div class="container">
-<div class="section-heading"><div class="kicker">OUR STUDENTS, THEIR MILESTONES</div><h2>Proud moments. New beginnings.</h2><p>Photos from certificate handovers and course completion celebrations at TSN Technology Academy. Select a photo to see it in full.</p></div>
+<div class="section-heading"><div class="kicker">STUDENT PHOTO ALBUMS</div><h2>Milestones worth remembering.</h2><p>Explore our practical training, graduation and certificate presentation albums. Open an album to browse its photos.</p></div>
+<div class="grid" id="certificate-albums"></div>
+<div id="certificate-album-detail" hidden>
+<button type="button" class="btn btn-outline album-back" id="certificate-album-back">← All albums</button>
+<div class="album-heading"><h3 id="certificate-album-title" tabindex="-1"></h3><p id="certificate-album-count"></p></div>
 <div class="grid certificate-grid" id="certificate-photos"></div>
+</div>
 <div class="gallery-empty" id="certificate-empty"><span class="gallery-label">THE NEXT CHAPTER</span><h3>Celebration photos are on their way.</h3><p>We look forward to sharing moments from our students’ certificate presentations here.</p><a href="courses.html" class="btn btn-outline">Explore our courses →</a></div>
 <noscript><p class="gallery-noscript">Enable JavaScript to browse certificate photos.</p></noscript>
 </div></section>
 <dialog class="photo-dialog" id="certificate-viewer" aria-labelledby="certificate-photo-title">
 <div class="photo-dialog-toolbar"><h2 id="certificate-photo-title"></h2><button class="photo-close" type="button" aria-label="Close photo" autofocus>×</button></div>
-<img id="certificate-full-photo" alt=""><p id="certificate-photo-caption"></p>
+<img id="certificate-full-photo" alt="">
+<div class="photo-dialog-controls"><button class="btn btn-outline" id="certificate-previous" type="button" aria-label="Previous photo">← Previous</button><span id="certificate-photo-counter" aria-live="polite"></span><button class="btn btn-outline" id="certificate-next" type="button" aria-label="Next photo">Next →</button></div>
 </dialog>
 <section class="cta"><div class="container"><div class="kicker">YOUR JOURNEY STARTS HERE</div><h2>Make your next milestone count.</h2><p>Build practical technology skills with TSN and take the next step in your learning journey.</p><a href="courses.html" class="btn">Find your course →</a></div></section>
 </main>

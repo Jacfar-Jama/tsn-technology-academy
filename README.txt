@@ -106,29 +106,27 @@ check all course details, permissions and contact information, and host the
 site using HTTPS.
 
 CERTIFICATE GALLERY
-The Gallery link opens certificates.html, which displays certificate handover
-photos. The gallery starts empty until you add your presentation photographs.
+The Gallery link opens certificates.html. Photos are organised into albums.
+The Frontend & Backend Graduation 2025 album contains 19 photos.
+The Networking & Cybersecurity Rack Building 2026 album contains 7 photos
+of students building a rack for networking and cybersecurity practice.
+Open an album to browse its photos; select a photo for full-size viewing.
+Use Previous/Next or the arrow keys to browse, and Escape or Close to exit.
+The All albums button returns to the album covers.
 
-1. Save photos in assets/images/certificates/ (create this folder if needed).
-   Use web-friendly JPEG files, ideally around 1600 pixels wide.
-2. Open assets/js/certificates-data.js.
-3. Add an object inside the tsnCertificates array for each photo, for example:
+HOW TO ADD PHOTOS OR ALBUMS
+1. Save photos in assets/images/certificates/ (a subfolder per album is useful).
+2. Open assets/js/certificates-data.js and add entries to tsnCertificates:
 
-   const tsnCertificates = [
-     {
-       image: "assets/images/certificates/ccna-presentation.jpg",
-       alt: "A student receiving a certificate from their trainer",
-       title: "CCNA certificate presentation",
-       course: "Cisco CCNA",
-       date: "2026-12-27"
-     }
-   ];
+   {
+     image: "assets/images/certificates/your-album/your-photo.jpg",
+     alt: "Describe the photograph for visitors using screen readers",
+     album: "Your album name"
+   }
 
-Replace the example with the photo's actual filename and details. Course and
-date are optional; use YYYY-MM-DD for dates. Separate entries with commas.
-Entries appear in the order listed; put the newest photos first.
-4. Save, deploy the changed files with the photos, and refresh the Gallery.
+Use the same album name to group photographs. A new album name creates a new
+album automatically. The first photo is the cover, and entries set the order.
+Separate entries with commas. Photo titles and subtitles are not displayed.
+3. Save and deploy the data file with the photos, then refresh the Gallery.
 
-Select a photo to open it in full. Close it with the close button, Escape,
-or by clicking outside the viewer. This static site has no admin upload form;
-photos are published by updating these files.
+This static website has no admin upload form; update these files to add photos.

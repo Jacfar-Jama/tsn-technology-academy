@@ -91,15 +91,24 @@ footer a:hover{color:#fff}
 .copyright{border-top:1px solid #ffffff20;padding-top:22px;font-size:12px}
 a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #70a8f5;outline-offset:3px}
 
-.certificate-grid:empty{display:none}
-.certificate-card{border:1px solid #e7edf5;border-radius:12px;overflow:hidden;background:#fff}
-.certificate-photo-button{display:block;position:relative;width:100%;border:0;background:var(--light);text-align:left;color:#fff}
-.certificate-photo-button img{display:block;width:100%;height:260px;object-fit:cover;transition:transform .25s}
-.certificate-photo-button:hover img{transform:scale(1.03)}
-.certificate-photo-hint{position:absolute;bottom:14px;right:14px;padding:6px 12px;border-radius:5px;background:#102544dc;font-size:12px;font-weight:650}
-.certificate-card figcaption{padding:22px}
-.certificate-card h3{font-size:19px;color:var(--navy);margin-bottom:6px;overflow-wrap:anywhere}
-.certificate-card p{font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.certificate-grid:empty,#certificate-albums[hidden]{display:none}
+.album-card{display:block;text-align:left;border:1px solid #e0e8f3;border-radius:14px;overflow:hidden;background:#fff;color:var(--text);transition:box-shadow .2s,transform .2s}
+.album-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #10254415}
+.album-card>img{display:block;width:100%;height:260px;object-fit:contain;background:var(--light)}
+.album-card-info{display:block;padding:22px}
+.album-card-title{display:block;font-size:20px;font-weight:750;line-height:1.3;color:var(--navy);margin-bottom:10px}
+.album-card-count{display:block;font-size:13px;color:var(--blue);font-weight:650}
+.album-back{margin-bottom:28px}
+.album-heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.album-heading h3{font-size:clamp(24px,4vw,32px);line-height:1.25;color:var(--navy);scroll-margin-top:110px}
+.album-heading p{color:var(--muted);font-size:14px}
+.certificate-photo-button{display:block;width:100%;border:1px solid #e0e8f3;border-radius:12px;overflow:hidden;background:var(--light)}
+.certificate-photo-button img{display:block;width:100%;height:260px;object-fit:contain}
+.certificate-photo-button:hover{border-color:var(--blue);box-shadow:0 4px 18px #10254415}
+.photo-dialog-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}
+.photo-dialog-controls .btn{padding:10px 14px;font-size:13px}
+.photo-dialog-controls span{font-size:14px;color:var(--muted);white-space:nowrap}
+.photo-dialog-controls button:disabled{opacity:.45;cursor:default}
 .gallery-empty{padding:60px 24px;text-align:center;background:var(--light);border:1px solid #e0e8f3;border-radius:16px}
 .gallery-label{display:inline-block;font-size:11px;letter-spacing:1.5px;color:var(--blue);font-weight:800;margin-bottom:16px}
 .gallery-empty h3{font-size:clamp(24px,4vw,32px);line-height:1.25;color:var(--navy);margin-bottom:14px}
